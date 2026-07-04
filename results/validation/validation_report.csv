@@ -1,0 +1,13 @@
+Case,Check,Pass,Detail
+ONEE,finite_signals,1,"All logged numeric signals must be finite."
+ONEE,no_collapse,1,"Frequency nadir 48.956 Hz (collapse threshold 47.5 Hz)."
+ONEE,ufls_triggered,1,"Max shed 10.0 %."
+ONEE,grid_restored,1,"Final shed 0.0 %, final state 0."
+ONEE,state_bounds,1,"State range [0, 5]."
+ONEE,governor_bounds,1,"Pm_pu range [0.000, 0.150]."
+SENELEC,finite_signals,1,"All logged numeric signals must be finite."
+SENELEC,no_collapse,1,"Frequency nadir 48.983 Hz (collapse threshold 47.0 Hz)."
+SENELEC,ufls_triggered,1,"Max shed 12.0 %."
+SENELEC,grid_restored,1,"Final shed 0.0 %, final state 0."
+SENELEC,state_bounds,1,"State range [0, 5]."
+SENELEC,governor_bounds,1,"Pm_pu range [0.000, 0.120]."
